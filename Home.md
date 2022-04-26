@@ -1,0 +1,45 @@
+Welcome to the Facial-Attribute-Classification-by-ML-Algorithms wiki!
+# Human Face Characteristics exploration
+# Model performance on face characteristic classification
+
+### The First Meeting Notes
+* dataset: UTK Face
+* Task: Explore the dataset
+* Next meeting time： Thursday at 1 pm
+-------------------------------------------------------------------
+### The Second Meeting notes
+* Task Deadline: Thursday 11:59 pm 
+* Next Meeting time: Friday at 1 pm
+
+1. The first-week task:
+(1). Labeling (Thomas)
+(2). Upload the image: (Oxana, Thomas, Jenifer, Yinzi)
+(3). Research models:
+* NN (Thomas)
+* Gradient Boosting (Yinzi)
+* Random forest (Jenifer)
+* haar cascade (Oxana)
+* sift
+* surf
+* vgg
+
+2. The second-week task:
+   (1). Implement the A/B model
+   (2).  Evaluation
+   (3). pick the best model
+   (4). Paper (if needed) 
+   (5). The model of improvements, Normalization, Regularization, hyperparameter tuning. 
+3. The Third-week task:
+   (1). debugging 
+   (2). feature interpretation
+   (3). visualization and explanation
+* **Note: May 15: Project Presentation (double confirm with the professor?)**
+
+### The Third Meeting notes
+* Next Task deadline: Thursday (04/28 at 11 am)
+* Next Meeting: office hour + meeting on Thursday (04/28 at 11 am)
+
+1. Next task:
+* all algorithm models are built(SVM, CNN, Gradient Boosting, Random forest etc) 
+* Talk to Professor to make sure our project direction is on the right track. 
+* some issues for the project talk to professor on Thursday
