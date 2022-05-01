@@ -50,3 +50,4 @@ Welcome to the Facial-Attribute-Classification-by-ML-Algorithms wiki!
 * Haar Cascade, SIFT can input images and output similarity scores
 * Facial Segmentation can crop out facial images of everything except a feature (nose, mouth, eyes, etc.)
 * Label balancing can take unbalanced labels and balance them while hopefully avoiding overfitting
+2. Next Meeting time: Monday (05/02) 1pm
