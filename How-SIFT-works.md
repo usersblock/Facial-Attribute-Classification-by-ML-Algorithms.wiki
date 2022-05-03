@@ -1,0 +1,2 @@
+# What is SIFT?
+### SIFT stands for Scale Invariant Feature Transform and is used for image feature extraction. It does so by locating key points within an image and extracting the gradients surrounding each key point. By doing so, we are able to locate objects in different images by comparing similar key points between a query image and the train image. The similarity of two images will be calculated via Lowe's Ratio for the purpose of this project.
