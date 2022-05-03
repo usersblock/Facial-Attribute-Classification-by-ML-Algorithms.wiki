@@ -1,2 +1,3 @@
-SMOTE(Synthetic Minority Over-sampling Technique) is technique that allows to increase the number of minority class instead of duplicating previous ones.
+#How SMOTE works
+###SMOTE(Synthetic Minority Over-sampling Technique) is technique that allows to increase the number of minority class instead of duplicating previous ones.
 If you have an imbalanced dataset, you can connect the model to the SMOTE module. SMOTE synthesizes new minor instances in the same way as real minor instances. SMOTE draws lines between existing instances to create synthetic and new minor instances on these lines.
