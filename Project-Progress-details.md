@@ -18,6 +18,8 @@
 3. What is left to do? 
    * complete finish our techniques building ( Mask, haar cascade, sift, unbalanced labels)
    * implement the above techniques to all our models and to see which models work the best.
+   * Hyperparameter tuning for each model and preprocessing method
    * Pick the best model and aggregate everything about that best model, sort the code and show the complete and whole picture for the best model in our presentation.
+   * Feature extraction for models to determine why the model succeeds or fails on the dataset
    * prepare the paper for our project
    * prepare for the presentation (ppt, graphs, etc)
