@@ -52,7 +52,7 @@ Welcome to the Facial-Attribute-Classification-by-ML-Algorithms wiki!
 * Label balancing can take unbalanced labels and balance them while hopefully avoiding overfitting
 2. Next Meeting time: Monday (05/02) 1pm
 
-# The fifth meeting
+### The fifth meeting
 1. meeting details
    * building the GitHub cookiecutter framework.
    * Show all the parts about haar cascade, unbalance label, mask, and sift from each individual. 
@@ -64,3 +64,12 @@ Welcome to the Facial-Attribute-Classification-by-ML-Algorithms wiki!
    (4) finish the haar cascade part ---- Yinzi
 3. Next Meeting time 
    Thursday （ chat the specific meeting time on slack on Wednesday) 
+
+### The sixth meeting notes
+   1. tasks
+    (1) dimension reduction
+    (2) apply all the feature extraction techniques to the machine learning model
+    (3) Prepare for presentation
+   2. Next meeting time
+   *  Saturday 7 pm
+  
