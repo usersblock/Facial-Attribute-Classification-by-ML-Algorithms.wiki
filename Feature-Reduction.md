@@ -7,8 +7,6 @@
   * PCA directions are highly sensitive to the scale of the data, do feature scaling before applying PCA. the image data is measured on a similar scale. The pixel values of each image are ranging from 0 to 255. not need feature scaling for PCA in our dataset. 
 
 ### 1.2 Non-negative matrix factorization- NMF  
-    * Like PCA, except the coefficients in the linear combination
-must be non-negative
     * Generally leads to zeros for factors that don’t contribute
     * Explains the dataset through factoring into two non-negative
 matrices
