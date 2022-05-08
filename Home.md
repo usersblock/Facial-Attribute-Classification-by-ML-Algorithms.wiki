@@ -72,4 +72,39 @@ Welcome to the Facial-Attribute-Classification-by-ML-Algorithms wiki!
     (3) Prepare for presentation
    2. Next meeting time
    *  Saturday 7 pm
-  
+### The seventh Meeting notes
+   1. Tasks before next Monday(05/09) meeting:
+      (1) get all the mask images
+      (2) combine all the techniques with our own model and get the accuracy
+      (3) Our current technique list:
+          * Balanced Labels
+          * PCA
+          * RFS
+          * PCA,RFS
+          * PCA Balanced Labels
+          * RFS Balanced Labels
+          * PCA, RFS Balanced Labels
+          * SIFT Labels
+          * SIFT Balanced Labels
+          * SIFT w/ PCA
+          * SIFT w/ RFS
+          * SIFT w/ PCA,RFS
+          * SIFT w/ PCA Balanced Labels
+          * SIFT w/ RFS Balanced Labels
+          * SIFT w/ PCA, RFS Balanced Labels
+          * Mask Labels
+          * Mask Balanced Labels
+          * Mask PCA
+          * Mask RFS
+          * Mask PCA, RFS
+          * Mask PCA Balanced Labels
+          * Mask RFS Balanced Labels
+          * Mask PCA, RFS Balanced Labels
+          * Mask SIFT Labels
+          * Mask SIFT Balanced Labels
+          * Mask SIFT w/ PCA
+          * Mask SIFT w/ RFS
+          * Mask SIFT w/ PCA
+      2. Next Meeting time: 
+         * Monday(05/09): 11am
+         
