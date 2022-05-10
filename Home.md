@@ -109,7 +109,7 @@ Welcome to the Facial-Attribute-Classification-by-ML-Algorithms wiki!
          *  Monday(05/09): 11am
 ### The eighth meeting notes
      1. Tasks: continue applying masks, sift, on our models. 
-         * Stratified sampling
+         *  Stratified sampling
      2. Next meeting time:
-         * Tuesday(09/10): 9am 
+         *  Tuesday(09/10): 9am 
          
