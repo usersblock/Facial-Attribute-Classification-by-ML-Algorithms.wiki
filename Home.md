@@ -107,4 +107,9 @@ Welcome to the Facial-Attribute-Classification-by-ML-Algorithms wiki!
          *  Mask SIFT w/ PCA
       2. Next Meeting time: 
          *  Monday(05/09): 11am
+### The eighth meeting notes
+     1. Tasks: continue applying masks, sift, on our models. 
+         * Stratified sampling
+     2. Next meeting time:
+         * Tuesday(09/10): 9am 
          
