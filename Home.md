@@ -112,4 +112,20 @@ Welcome to the Facial-Attribute-Classification-by-ML-Algorithms wiki!
          *  Stratified sampling
      2. Next meeting time:
          *  Tuesday(09/10): 9am 
-         
+### The tenth Meeting Notes:
+    1. part Finished
+       * apply all 10 masks to our individual model
+       * apply sift to our individual model
+       * apply PCA and RFS to our individual model
+       * apply balanced labels to our individual model
+       * prepare the powerpoint and presentation for today class
+    2. Next task: 
+       * Continue working on apply masks, PCA, RFS, sift, balanced label to our individual model
+       * Plot graph about our result 
+       * Hyperparameter tuning for our individual model
+       * Cross validation for our best model
+       * pick the best model and dig inside why/which features make this model works best. 
+       * paper
+    3. next meeting 
+       * will chat on the slack
+    
