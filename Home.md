@@ -128,4 +128,10 @@ Welcome to the Facial-Attribute-Classification-by-ML-Algorithms wiki!
        * paper
     3. next meeting 
        * will chat on the slack
+### The eleventh meeting notes (05/13/2022)
+
+   1. Next tasks:
+      * Develop a simple model for comparison: KNN(Thomas)
+      * Develop a dummy model for comparison(Jennifer)
+      * Develop a simple model for comparison: Logistic Regression (Oxana)
     
