@@ -134,4 +134,10 @@ Welcome to the Facial-Attribute-Classification-by-ML-Algorithms wiki!
       * Develop a simple model for comparison: KNN(Thomas)
       * Develop a dummy model for comparison(Jennifer)
       * Develop a simple model for comparison: Logistic Regression (Oxana)
-    
+      * EDA (Yinzi) 
+   2. * Train - test split 30%
+      * Test on 5000 images
+      * Test size split 25%
+      * Use the original dataset
+      * Create Markdown in all notebooks 
+      * Use Dataframe functions Thomas posted
