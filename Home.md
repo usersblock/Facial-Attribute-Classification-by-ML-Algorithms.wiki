@@ -141,3 +141,4 @@ Welcome to the Facial-Attribute-Classification-by-ML-Algorithms wiki!
       * Use the original dataset
       * Create Markdown in all notebooks 
       * Use Dataframe functions Thomas posted
+   3. Next meeting: Sunday (05/15/22) 1pm
