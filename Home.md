@@ -142,3 +142,9 @@ Welcome to the Facial-Attribute-Classification-by-ML-Algorithms wiki!
       * Create Markdown in all notebooks 
       * Use Dataframe functions Thomas posted
    3. Next meeting: Sunday (05/15/22) 1pm
+### The 12th meeting notes
+    1. Gradient Boosting/other Feature interpretation(feature extraction)
+    2. PPT: dataset, base model, best model, feature extraction, best model pipeline
+    3. Gradient Bossting Hyperparameter tuning
+    4. the best model why is better and why does it work
+    * Next Meeting Tuesday 9am
